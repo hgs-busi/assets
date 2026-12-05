@@ -64,7 +64,7 @@ Blogger URL: https://hgs-stock.blogspot.com/2026/12/pqc-6.html
 네이버 URL: 
 ```
 
-## 네이버 게시글 본문
+## 네이버 게시글 본문 내용
 
 [이미지 1 / 파일 01_main.png]
 
